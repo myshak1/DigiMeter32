@@ -14,7 +14,7 @@
 #include "app_config.h"
 
 #define CFG_MAGIC   0x444D3332u   /* 'DM32' */
-#define CFG_VERSION 2u   /* 2: fabryczna kalibracja SP2KMO */
+#define CFG_VERSION 2u
 #define NVS_NS      "dm32"
 #define NVS_KEY     "cfg"
 

@@ -70,6 +70,8 @@ menu "DigiMeter32"
         config DM32_LCD_FLIP
             bool "Obroc obraz o 180 stopni"
             default n
+            help
+                Wlacz, gdy obraz jest do gory nogami w Twojej obudowie.
         config DM32_LCD_BGR
             bool "Kolejnosc kolorow BGR (wylacz, gdy czerwony i niebieski sa zamienione)"
             default y
@@ -139,9 +141,13 @@ menu "DigiMeter32"
                 przewodach sprzegacza) na napiecia na wejsciu ADS1115.
 
         config DM32_DEFAULT_CAL
-            bool "Fabryczna kalibracja z pomiarow SP2KMO (IC-7000, 2026-11-01)"
-            default y
+            bool "Kalibracja miernika SP2KMO (tylko dla tego egzemplarza!)"
+            default n
             help
+                Krzywe zmierzone na jednym mierniku (IC-7000, 2026-11-01).
+                W innym mierniku moc bedzie bledna, a ekran nie pokaze UNCAL.
+                Zostaw wylaczone i zrob wlasna kalibracje ("cal fwd").
+
                 Profil 1 "KF 80-6m": krzywa z 40 m (5/10/25/50/100 W).
                 Profil 2 "160m": krzywa z 40 m przeskalowana wg punktu 10 W
                 na 1,84 MHz (wstepnie - do sprawdzenia).

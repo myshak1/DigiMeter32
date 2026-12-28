@@ -103,7 +103,7 @@ static lv_obj_t *mk_rect(lv_obj_t *parent, int x, int y, int w, int h, uint32_t 
 static void set_text_if(lv_obj_t *l, char *cache, size_t cache_len, const char *txt)
 {
     if (strncmp(cache, txt, cache_len) != 0) {
-        snprintf(cache, cache_len, "%s", txt);
+        strlcpy(cache, txt, cache_len);
         lv_label_set_text(l, txt);
     }
 }

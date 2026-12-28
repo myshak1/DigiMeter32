@@ -32,15 +32,18 @@ python3 docs/schematic.py schematic svg      # albo: schematic pdf, schematic pn
 ## Firmware
 
 ESP-IDF 5.5 + LVGL 9, w katalogu [`firmware/`](firmware/) — kompilacja,
-ekran, kalibracja i polecenia konsoli opisane są w [`firmware/README.md`](firmware/README.md).
+ekran, kalibracja i polecenia konsoli opisane są w [`firmware/README.pl.md`](firmware/README.pl.md).
+
+> **Zanim wgrasz:** każdy miernik wymaga własnej kalibracji — do tego czasu ekran
+> pokazuje **UNCAL**, a moc jest tylko orientacyjna. Sprawdź też sterownik LCD
+> (domyślnie ILI9488). Patrz [Zanim wgrasz](firmware/README.pl.md#zanim-wgrasz).
 
 ![Ekran: nadawanie 17 W na sztuczne obciążenie, SWR 1,02](docs/screen-photo.png)
 
 - Pomiar wyłącznie przez ADS1115; gdy go brak, na ekranie świeci **ADC ERR**,
   a firmware co sekundę ponawia wykrywanie.
-- Wbudowana kalibracja z pomiarów autora (KF 80–6 m, 160 m) i 4 profile
-  kalibracji; każde pasmo można skalibrować jednym punktem znanej mocy
-  (`profile copy`, `cal scale`).
+- 4 profile kalibracji; kalibrujesz z konsoli szeregowej przy kilku znanych
+  mocach, a kolejne pasma już jednym punktem (`profile copy`, `cal scale`).
 - AVG/PEP wybiera przełącznik włącz/wyłącz (D25 do masy: zwarty = PEP).
   Przycisk chwilowy: długo — następny profil. Nadawanie widać jako **TX**
   w prawym górnym rogu ekranu.
@@ -48,6 +51,7 @@ ekran, kalibracja i polecenia konsoli opisane są w [`firmware/README.md`](firmw
 ```
 cd firmware
 idf.py set-target esp32
+idf.py menuconfig              # DigiMeter32: sterownik LCD, piny
 idf.py build flash monitor
 ```
 

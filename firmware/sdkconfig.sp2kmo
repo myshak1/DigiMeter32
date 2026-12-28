@@ -1,0 +1,12 @@
+# SPDX-FileCopyrightText: 2026 Kris SP2KMO
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Ustawienia egzemplarza SP2KMO, wczytywane dodatkowo po sdkconfig.defaults:
+#
+#   idf.py -B build_sp2kmo -D IDF_TARGET=esp32 -D SDKCONFIG=build_sp2kmo/sdkconfig \
+#          -D SDKCONFIG_DEFAULTS="sdkconfig.defaults;sdkconfig.sp2kmo" build
+
+# LCD zamontowany w obudowie "do gory nogami"
+CONFIG_DM32_LCD_FLIP=y
+
+# Kalibracja z pomiarow tego jednego miernika - w innym bedzie bledna
+CONFIG_DM32_DEFAULT_CAL=y

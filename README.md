@@ -32,15 +32,19 @@ python3 docs/schematic.py schematic svg      # or: schematic pdf, schematic png
 ## Firmware
 
 ESP-IDF 5.5 + LVGL 9, in [`firmware/`](firmware/) — build, screen, calibration
-and console commands are described in [`firmware/README.md`](firmware/README.md) (Polish).
+and console commands are described in [`firmware/README.md`](firmware/README.md).
+
+> **Before you flash:** every meter needs its own calibration — until then the
+> screen shows **UNCAL** and the power reading is only a rough estimate. Also check
+> your LCD driver (default ILI9488).
+> See [Before you flash](firmware/README.md#before-you-flash).
 
 ![Screen: transmitting 17 W into a dummy load, SWR 1.02](docs/screen-photo.png)
 
 - Measurement via ADS1115 only; if it is missing, the screen shows **ADC ERR**
   and the firmware keeps retrying every second.
-- Built-in calibration from the author's measurements (HF 80–6 m, 160 m) and
-  4 calibration profiles; any band can be calibrated with one known power
-  point (`profile copy`, `cal scale`).
+- 4 calibration profiles, calibrated from the serial console at a few known power
+  levels; further bands need just one point (`profile copy`, `cal scale`).
 - AVG/PEP selected with an on/off toggle switch (D25 to GND: closed = PEP).
   Momentary button: long press — next profile. Transmitting is shown as **TX**
   in the top-right corner of the screen.
@@ -48,6 +52,7 @@ and console commands are described in [`firmware/README.md`](firmware/README.md)
 ```
 cd firmware
 idf.py set-target esp32
+idf.py menuconfig              # DigiMeter32: LCD driver, pins
 idf.py build flash monitor
 ```
 
