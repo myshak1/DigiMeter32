@@ -1,2 +1,4 @@
+# SPDX-FileCopyrightText: 2026 Kris SP2KMO
+# SPDX-License-Identifier: GPL-3.0-or-later
 # Konsola (kalibracja) na natywnym porcie USB ESP32-C6
 CONFIG_ESP_CONSOLE_USB_SERIAL_JTAG=y

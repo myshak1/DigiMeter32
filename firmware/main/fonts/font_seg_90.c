@@ -1,3 +1,9 @@
+/*
+ * SPDX-License-Identifier: OFL-1.1
+ * Bitmap conversion (Modified Version) of DSEG7 Classic Bold.
+ * Original font: Copyright (c) 2017, keshikan (http://www.keshikan.net), with Reserved Font Name "DSEG".
+ * Full license and notices: OFL.txt in this directory.
+ */
 /* Wygenerowane przez tools/gen_lvgl_font.py - nie edytowac recznie.
  * Font: DSEG7Classic-Bold.ttf, 90 px, 4 bpp (SIL OFL 1.1)
  * Znaki: '!-.0123456789' */

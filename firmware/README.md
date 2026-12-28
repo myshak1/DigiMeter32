@@ -250,3 +250,12 @@ main/
   button.c              przełącznik AVG/PEP i przycisk profilu
 tools/gen_lvgl_font.py  generator czcionek LVGL
 ```
+
+---
+
+## Licencja
+
+Firmware: [GNU GPL v3.0 lub późniejsza](../LICENSE) (`GPL-3.0-or-later`),
+Copyright © 2026 Kris SP2KMO. Czcionki w `main/fonts/`: SIL OFL 1.1
+([`OFL.txt`](main/fonts/OFL.txt)). ESP-IDF (Apache 2.0) i LVGL (MIT):
+[THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md).

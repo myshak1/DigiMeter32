@@ -1,4 +1,8 @@
 /*
+ * SPDX-FileCopyrightText: 2026 Kris SP2KMO
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
+/*
  * DigiMeter32 by SP2KMO
  * Cyfrowy odczyt mocy i SWR z analogowego reflektometru.
  * ESP32 (WROOM-32D, tez C6) + LCD 4" 480x320 SPI (ILI9488/ILI9486/ST7796S) + LVGL.

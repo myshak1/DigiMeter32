@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Kris SP2KMO
+# SPDX-License-Identifier: GPL-3.0-or-later
 # 1 ms tick - potrzebne do odpytywania ADS1115 i płynnego LVGL
 CONFIG_FREERTOS_HZ=1000
 

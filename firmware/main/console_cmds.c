@@ -1,4 +1,8 @@
 /*
+ * SPDX-FileCopyrightText: 2026 Kris SP2KMO
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
+/*
  * Konsola szeregowa (USB) do kalibracji i ustawien.
  * Wpisz "help", zeby zobaczyc liste polecen.
  */

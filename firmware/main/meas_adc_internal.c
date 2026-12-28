@@ -1,4 +1,8 @@
 /*
+ * SPDX-FileCopyrightText: 2026 Kris SP2KMO
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
+/*
  * Pomiar wbudowanym ADC (ESP32 lub ESP32-C6) w trybie ciaglym (DMA).
  * 2 kanaly x 10 kS/s, srednia i maksimum w ramce. Maksimum liczone
  * z blokow po 8 probek, zeby szum pojedynczych probek nie zawyzal PEP.

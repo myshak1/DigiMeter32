@@ -20,6 +20,7 @@ Analogowa wskazówka miernika działa dalej bez zmian.
 | [`docs/schematic.py`](docs/schematic.py) | źródło schematu (Python + [schemdraw](https://schemdraw.readthedocs.io)) |
 | [`docs/screen-photo.png`](docs/screen-photo.png) | podgląd ekranu |
 | [`firmware/`](firmware/) | firmware ESP32 (ESP-IDF) |
+| [`LICENSE`](LICENSE), [`LICENSES/`](LICENSES/), [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) | licencje |
 
 Ponowne wygenerowanie schematu:
 
@@ -126,6 +127,22 @@ praktycznie tę samą czułość od 80 do 6 m (±2 %), więc wystarcza jedna krz
 kalibracji na KF. Na 80 m miernik wprowadza w linię SWR ok. 1,6, a na 160 m
 ponad 3 (radio obcina moc) — to cecha sprzęgacza tego miernika na najniższych
 pasmach, nie przeróbki, bo bufor jest za detektorami, poza torem w.cz.
+
+## Licencja
+
+- **Firmware i skrypty** (`firmware/`, `docs/schematic.py`):
+  [GNU GPL v3.0 lub późniejsza](LICENSE) (`GPL-3.0-or-later`). Można używać,
+  budować i zmieniać; kto rozpowszechnia zmienioną wersję, musi udostępnić jej
+  kod źródłowy na tej samej licencji.
+- **Schemat, zdjęcia i dokumentacja** (wszystko w `docs/` oprócz `schematic.py`
+  oraz pliki README): [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt) — z podaniem
+  autora „Kris SP2KMO” i udostępnianiem zmian na tych samych zasadach.
+- **Czcionki ekranu** (`firmware/main/fonts/`): SIL OFL 1.1, patrz
+  [`OFL.txt`](firmware/main/fonts/OFL.txt).
+- **Składniki innych autorów** (ESP-IDF — Apache 2.0, LVGL — MIT):
+  [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+Copyright © 2026 Kris SP2KMO.
 
 ## Autor
 

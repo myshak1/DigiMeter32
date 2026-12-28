@@ -1,3 +1,7 @@
+/*
+ * SPDX-FileCopyrightText: 2026 Kris SP2KMO
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
 #pragma once
 /*
  * Przycisk chwilowy: dlugo (>0,8 s) = nastepny profil kalibracji.

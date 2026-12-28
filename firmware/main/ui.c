@@ -1,4 +1,8 @@
 /*
+ * SPDX-FileCopyrightText: 2026 Kris SP2KMO
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
+/*
  * Ekran 480x320 w stylu przyrzadu pomiarowego: odczyty siedmiosegmentowe
  * (DSEG7) z wygaszonymi segmentami w tle, opisy Barlow Semi Condensed,
  * annuncjatory statusu u gory i parametry pomocnicze u dolu.

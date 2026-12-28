@@ -20,6 +20,7 @@ display. The meter's analog needle keeps working unchanged.
 | [`docs/schematic.py`](docs/schematic.py) | schematic source (Python + [schemdraw](https://schemdraw.readthedocs.io)) |
 | [`docs/screen-photo.png`](docs/screen-photo.png) | screen preview |
 | [`firmware/`](firmware/) | ESP32 firmware (ESP-IDF) |
+| [`LICENSE`](LICENSE), [`LICENSES/`](LICENSES/), [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) | licenses |
 
 To regenerate the schematic:
 
@@ -130,6 +131,23 @@ calibration curve is enough for HF. On 80 m the meter itself puts an SWR of
 about 1.6 into the line, and on 160 m over 3 (the radio folds back its power).
 This is a property of that meter's coupler on the lowest bands, not of the
 modification — the buffer sits after the detectors, outside the RF path.
+
+## License
+
+- **Firmware and scripts** (`firmware/`, `docs/schematic.py`):
+  [GNU GPL v3.0 or later](LICENSE) (`GPL-3.0-or-later`). You may use, build and
+  modify it; if you distribute a modified version, its source must be available
+  under the same license.
+- **Schematic, photos and documentation** (everything in `docs/` except
+  `schematic.py`, and the README files):
+  [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt) — credit "Kris SP2KMO" and share
+  changes under the same license.
+- **Display fonts** (`firmware/main/fonts/`): SIL OFL 1.1, see
+  [`OFL.txt`](firmware/main/fonts/OFL.txt).
+- **Third-party components** (ESP-IDF — Apache 2.0, LVGL — MIT):
+  [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+Copyright © 2026 Kris SP2KMO.
 
 ## Author
 

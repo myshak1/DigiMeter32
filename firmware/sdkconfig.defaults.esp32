@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Kris SP2KMO
+# SPDX-License-Identifier: GPL-3.0-or-later
 # ESP32 (WROOM-32D): konsola na UART0 przez przejsciowke USB na plytce
 CONFIG_ESP_CONSOLE_UART_DEFAULT=y
 CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_240=y

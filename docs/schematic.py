@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Kris SP2KMO
+# SPDX-License-Identifier: GPL-3.0-or-later
 """DigiMeter32 by SP2KMO — full schematic diagram (schemdraw)."""
 import sys
 import schemdraw

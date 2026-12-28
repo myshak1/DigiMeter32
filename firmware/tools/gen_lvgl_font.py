@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 Kris SP2KMO
+# SPDX-License-Identifier: GPL-3.0-or-later
 """
 Konwerter TTF -> font LVGL 9 (lv_font_fmt_txt, 4 bpp, bez kompresji).
 Zamiennik lv_font_conv (Node) oparty o Pillow.
@@ -70,6 +72,9 @@ def main():
     x_h = ink_h("x") or cap_h
 
     o = []
+    o.append("/*\n * SPDX-License-Identifier: OFL-1.1")
+    o.append(" * Bitmap conversion (Modified Version) of an SIL OFL 1.1 font;")
+    o.append(" * copyright notices and full license: main/fonts/OFL.txt.\n */")
     o.append("/* Wygenerowane przez tools/gen_lvgl_font.py - nie edytowac recznie.")
     o.append(f" * Font: {path.replace(chr(92), '/').split('/')[-1]}, {size} px, 4 bpp (SIL OFL 1.1)")
     o.append(f" * Znaki: {chars!r} */")

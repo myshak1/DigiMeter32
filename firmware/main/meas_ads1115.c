@@ -1,4 +1,8 @@
 /*
+ * SPDX-FileCopyrightText: 2026 Kris SP2KMO
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
+/*
  * Pomiar przez ADS1115 (16 bit, I2C). Pomiary pojedyncze 860 S/s
  * na przemian FWD/REF, z automatycznym doborem wzmocnienia (PGA)
  * osobno dla kazdego kanalu - maly sygnal REF dostaje wieksze

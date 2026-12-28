@@ -1,4 +1,8 @@
 /*
+ * SPDX-FileCopyrightText: 2026 Kris SP2KMO
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
+/*
  * Minimalny sterownik SPI dla ILI9488 / ILI9486 / ST7796S 480x320
  * oparty o esp_lcd_panel_io_spi (DMA, asynchroniczne przesylanie).
  *

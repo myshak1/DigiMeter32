@@ -1,3 +1,9 @@
+/*
+ * SPDX-License-Identifier: OFL-1.1
+ * Bitmap conversion (Modified Version) of Barlow Semi Condensed SemiBold.
+ * Original font: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow).
+ * Full license and notices: OFL.txt in this directory.
+ */
 /* Wygenerowane przez tools/gen_lvgl_font.py - nie edytowac recznie.
  * Font: BarlowSemiCondensed-SemiBold.ttf, 22 px, 4 bpp (SIL OFL 1.1)
  * Znaki: ' !"#$%&\'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~' */
