@@ -33,7 +33,7 @@ python3 docs/schematic.py schematic svg      # albo: schematic pdf, schematic pn
 ESP-IDF 5.5 + LVGL 9, w katalogu [`firmware/`](firmware/) — kompilacja,
 ekran, kalibracja i polecenia konsoli opisane są w [`firmware/README.md`](firmware/README.md).
 
-![Ekran: nadawanie 100 W na sztuczne obciążenie](docs/screen.png)
+![Ekran: nadawanie 17 W na sztuczne obciążenie, SWR 1,02](docs/screen.png)
 
 - Pomiar wyłącznie przez ADS1115; gdy go brak, na ekranie świeci **ADC ERR**,
   a firmware co sekundę ponawia wykrywanie.

@@ -33,7 +33,7 @@ python3 docs/schematic.py schematic svg      # or: schematic pdf, schematic png
 ESP-IDF 5.5 + LVGL 9, in [`firmware/`](firmware/) — build, screen, calibration
 and console commands are described in [`firmware/README.md`](firmware/README.md) (Polish).
 
-![Screen: transmitting 100 W into a dummy load](docs/screen.png)
+![Screen: transmitting 17 W into a dummy load, SWR 1.02](docs/screen.png)
 
 - Measurement via ADS1115 only; if it is missing, the screen shows **ADC ERR**
   and the firmware keeps retrying every second.
