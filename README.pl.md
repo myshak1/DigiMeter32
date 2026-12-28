@@ -18,7 +18,7 @@ Analogowa wskazówka miernika działa dalej bez zmian.
 | [`docs/schematic.svg`](docs/schematic.svg) | to samo w grafice wektorowej |
 | [`docs/schematic.png`](docs/schematic.png) | podgląd |
 | [`docs/schematic.py`](docs/schematic.py) | źródło schematu (Python + [schemdraw](https://schemdraw.readthedocs.io)) |
-| [`docs/screen.png`](docs/screen.png) | podgląd ekranu |
+| [`docs/screen-photo.png`](docs/screen-photo.png) | podgląd ekranu |
 | [`firmware/`](firmware/) | firmware ESP32 (ESP-IDF) |
 
 Ponowne wygenerowanie schematu:
@@ -33,7 +33,7 @@ python3 docs/schematic.py schematic svg      # albo: schematic pdf, schematic pn
 ESP-IDF 5.5 + LVGL 9, w katalogu [`firmware/`](firmware/) — kompilacja,
 ekran, kalibracja i polecenia konsoli opisane są w [`firmware/README.md`](firmware/README.md).
 
-![Ekran: nadawanie 17 W na sztuczne obciążenie, SWR 1,02](docs/screen.png)
+![Ekran: nadawanie 17 W na sztuczne obciążenie, SWR 1,02](docs/screen-photo.png)
 
 - Pomiar wyłącznie przez ADS1115; gdy go brak, na ekranie świeci **ADC ERR**,
   a firmware co sekundę ponawia wykrywanie.

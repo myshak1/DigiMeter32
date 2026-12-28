@@ -10,7 +10,7 @@ przez bufor o dużej impedancji.
 Schemat, lista części i połączenia: [README projektu](../README.pl.md),
 [`docs/schematic.pdf`](../docs/schematic.pdf).
 
-![Ekran: nadawanie 17 W na sztuczne obciążenie, SWR 1,02](../docs/screen.png)
+![Ekran: nadawanie 17 W na sztuczne obciążenie, SWR 1,02](../docs/screen-photo.png)
 
 ---
 
